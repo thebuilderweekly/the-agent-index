@@ -23,9 +23,9 @@ The full inclusion criterion is in [STANDARDS.md](./STANDARDS.md).
 - [Communication](#communication-3) (3)
 - [Guardrails and Safety](#guardrails-and-safety-2) (2)
 - [Credentials and Tool Management](#credentials-and-tool-management-3) (3)
-- [MCP Ecosystem](#mcp-ecosystem-3) (3)
+- [MCP Ecosystem](#mcp-ecosystem-4) (4)
 
-**51 entries across 12 categories.**
+**52 entries across 12 categories.**
 
 ---
 
@@ -678,7 +678,7 @@ The MCP-native answer in this category. Metorial hosts your MCP servers, vaults 
 
 ---
 
-## MCP Ecosystem (3)
+## MCP Ecosystem (4)
 
 <details>
 <summary>What this category is for</summary>
@@ -695,6 +695,17 @@ MCP server that feeds agents up-to-date library documentation and code examples 
 Coding agents keep hallucinating APIs that do not exist because their training data froze before the library's last breaking change. Context7 is the fix: an MCP server that pulls the current docs at call time, so when an agent asks 'how do I use this library', the answer matches reality. Simple idea; outsized impact on agent code quality.
 
 **Integration:** MCP Server · **Homepage:** [Context7](https://context7.com) · **Docs:** [https://context7.com/docs](https://context7.com/docs) · **GitHub:** [https://github.com/upstash/context7](https://github.com/upstash/context7) · **Open source**
+
+</details>
+
+<details>
+<summary>GPYou - <strong>Live GPU availability and pricing</strong> - <a href="https://gpyou.ai/mcp">Website</a></summary>
+
+Hosted MCP server for checking GPU stock, hourly rental quotes, and daily price changes across cloud providers.
+
+An agent can check which machines are in stock before choosing where to run a job. Pass `count=1` to `find_gpus` to compare single-GPU offers. The public lookups need no key and cannot start a rental.
+
+**Integration:** MCP Server · **Homepage:** [GPYou](https://gpyou.ai) · **Docs:** [https://gpyou.ai/mcp](https://gpyou.ai/mcp)
 
 </details>
 
