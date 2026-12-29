@@ -23,9 +23,9 @@ The full inclusion criterion is in [STANDARDS.md](./STANDARDS.md).
 - [Communication](#communication-3) (3)
 - [Guardrails and Safety](#guardrails-and-safety-2) (2)
 - [Credentials and Tool Management](#credentials-and-tool-management-3) (3)
-- [MCP Ecosystem](#mcp-ecosystem-3) (3)
+- [MCP Ecosystem](#mcp-ecosystem-4) (4)
 
-**51 entries across 12 categories.**
+**52 entries across 12 categories.**
 
 ---
 
@@ -678,12 +678,23 @@ The MCP-native answer in this category. Metorial hosts your MCP servers, vaults 
 
 ---
 
-## MCP Ecosystem (3)
+## MCP Ecosystem (4)
 
 <details>
 <summary>What this category is for</summary>
 
 Tools and registries built around the Model Context Protocol — the open standard for connecting agents to external capabilities. MCP servers expose specific tools to agents through a uniform interface, and registries help agents discover what's available. The bar is the same as everywhere else in the Index: an agent must be able to install, register, and use the server through a programmatic path.
+
+</details>
+
+<details>
+<summary>Altworthy - <strong>Software ownership and alternatives</strong> - <a href="https://altworthy.com/agents">Website</a></summary>
+
+Look up who owns an app and compare alternatives using dated sources.
+
+An agent replacing Gmail can filter for a free plan, check the parent company and cite the evidence for each result. The ten lookup tools work without a key at `https://altworthy.com/mcp`. The daily limit counts products returned, up to 1,000 per person or address.
+
+**Integration:** MCP Server · **Homepage:** [Altworthy](https://altworthy.com) · **Docs:** [https://altworthy.com/agents](https://altworthy.com/agents)
 
 </details>
 
